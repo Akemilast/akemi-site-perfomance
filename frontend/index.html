@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Otimização Softwares - Soluções em Performance</title>
+    <meta name="description" content="Softwares de otimização para Windows. Aumente a performance do seu sistema com nossas ferramentas profissionais.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/components.css">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__brand">
+                <a href="/" class="nav__logo">
+                    <i class="fas fa-rocket"></i>
+                    <span>Otimização</span>
+                </a>
+            </div>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active">Início</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#products" class="nav__link">Produtos</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">Sobre</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contato</a>
+                    </li>
+                </ul>
+                
+                <div class="nav__actions">
+                    <button class="btn btn--ghost" id="login-btn">
+                        <i class="fas fa-sign-in-alt"></i>
+                        Entrar
+                    </button>
+                    <button class="btn btn--primary" id="register-btn">
+                        <i class="fas fa-user-plus"></i>
+                        Cadastrar
+                    </button>
+                    <div class="user-menu" id="user-menu" style="display: none;">
+                        <button class="user-menu__toggle" id="user-menu-toggle">
+                            <i class="fas fa-user-circle"></i>
+                            <span id="user-name">Usuário</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="user-menu__dropdown" id="user-dropdown">
+                            <a href="#" class="user-menu__item" id="profile-link">
+                                <i class="fas fa-user"></i>
+                                Perfil
+                            </a>
+                            <a href="my-tickets.html" class="user-menu__item" id="support-link">
+                                <i class="fas fa-ticket-alt"></i>
+                                Meus Tickets
+                            </a>
+                            <hr class="user-menu__divider">
+                            <a href="#" class="user-menu__item" id="logout-link">
+                                <i class="fas fa-sign-out-alt"></i>
+                                Sair
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        Otimize seu <span class="text-gradient">Sistema</span><br>
+                        com Nossos Softwares
+                    </h1>
+                    <p class="hero__description">
+                        Soluções profissionais de otimização para Windows. 
+                        Aumente a performance, libere espaço e acelere seu computador 
+                        com nossas ferramentas especializadas.
+                    </p>
+                    <div class="hero__actions">
+                        <button class="btn btn--primary btn--large" id="explore-products">
+                            <i class="fas fa-rocket"></i>
+                            Explorar Produtos
+                        </button>
+                        <button class="btn btn--outline btn--large" id="learn-more">
+                            <i class="fas fa-play"></i>
+                            Saiba Mais
+                        </button>
+                    </div>
+                    <div class="hero__stats">
+                        <div class="stat">
+                            <span class="stat__number">50K+</span>
+                            <span class="stat__label">Downloads</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat__number">4.8</span>
+                            <span class="stat__label">Avaliação</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat__number">24/7</span>
+                            <span class="stat__label">Suporte</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <div class="hero__graphic">
+                        <div class="floating-card card-1">
+                            <i class="fas fa-tachometer-alt"></i>
+                            <span>Performance</span>
+                        </div>
+                        <div class="floating-card card-2">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Segurança</span>
+                        </div>
+                        <div class="floating-card card-3">
+                            <i class="fas fa-cogs"></i>
+                            <span>Otimização</span>
+                        </div>
+                        <div class="hero__center">
+                            <i class="fas fa-desktop"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features" id="features">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Por que escolher nossos softwares?</h2>
+                    <p class="section__description">
+                        Desenvolvemos soluções especializadas para maximizar a performance do seu sistema
+                    </p>
+                </div>
+                
+                <div class="features__grid">
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3 class="feature__title">Performance Máxima</h3>
+                        <p class="feature__description">
+                            Otimizações avançadas que aumentam significativamente a velocidade do seu sistema
+                        </p>
+                    </div>
+                    
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="feature__title">Segurança Garantida</h3>
+                        <p class="feature__description">
+                            Todas as operações são seguras e não comprometem a estabilidade do sistema
+                        </p>
+                    </div>
+                    
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <i class="fas fa-user-friendly"></i>
+                        </div>
+                        <h3 class="feature__title">Interface Intuitiva</h3>
+                        <p class="feature__description">
+                            Design moderno e fácil de usar, mesmo para usuários iniciantes
+                        </p>
+                    </div>
+                    
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3 class="feature__title">Suporte 24/7</h3>
+                        <p class="feature__description">
+                            Equipe especializada disponível para ajudar você a qualquer momento
+                        </p>
+                    </div>
+                    
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                        <h3 class="feature__title">Atualizações Constantes</h3>
+                        <p class="feature__description">
+                            Novos recursos e melhorias são adicionados regularmente
+                        </p>
+                    </div>
+                    
+                    <div class="feature__card">
+                        <div class="feature__icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <h3 class="feature__title">Preço Justo</h3>
+                        <p class="feature__description">
+                            Soluções profissionais a preços acessíveis para todos
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Preview Section -->
+        <section class="products-preview" id="products">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Nossos Produtos</h2>
+                    <p class="section__description">
+                        Conheça nossa linha completa de softwares de otimização
+                    </p>
+                </div>
+                
+                <div class="products__grid" id="products-grid">
+                    <!-- Produtos serão carregados dinamicamente via JavaScript -->
+                </div>
+                
+                <div class="products__actions">
+                    <a href="catalog.html" class="btn btn--primary btn--large">
+                        <i class="fas fa-th-large"></i>
+                        Ver Catálogo Completo
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about__content">
+                    <div class="about__text">
+                        <h2 class="section__title">Sobre Nós</h2>
+                        <p class="about__description">
+                            Somos uma empresa especializada em desenvolvimento de softwares de otimização 
+                            para Windows. Com anos de experiência no mercado, desenvolvemos soluções 
+                            que realmente fazem a diferença na performance do seu sistema.
+                        </p>
+                        <p class="about__description">
+                            Nossa missão é fornecer ferramentas profissionais, seguras e eficazes 
+                            que ajudem usuários e empresas a maximizar o potencial de seus computadores.
+                        </p>
+                        <div class="about__features">
+                            <div class="about__feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Mais de 5 anos de experiência</span>
+                            </div>
+                            <div class="about__feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Mais de 50.000 usuários satisfeitos</span>
+                            </div>
+                            <div class="about__feature">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Suporte técnico especializado</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about__image">
+                        <div class="about__graphic">
+                            <div class="about__card">
+                                <i class="fas fa-code"></i>
+                                <h4>Desenvolvimento</h4>
+                                <p>Código limpo e otimizado</p>
+                            </div>
+                            <div class="about__card">
+                                <i class="fas fa-users"></i>
+                                <h4>Equipe</h4>
+                                <p>Profissionais especializados</p>
+                            </div>
+                            <div class="about__card">
+                                <i class="fas fa-award"></i>
+                                <h4>Qualidade</h4>
+                                <p>Produtos testados e aprovados</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Entre em Contato</h2>
+                    <p class="section__description">
+                        Tem dúvidas? Precisa de suporte? Estamos aqui para ajudar!
+                    </p>
+                </div>
+                
+                <div class="contact__content">
+                    <div class="contact__info">
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h4>Email</h4>
+                                <p>contato@otimizacao.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h4>Telefone</h4>
+                                <p>+55 (11) 99999-9999</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="fab fa-discord"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h4>Discord</h4>
+                                <p>akemi.gg</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact__item">
+                            <div class="contact__icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact__details">
+                                <h4>Horário de Atendimento</h4>
+                                <p>Segunda a Sexta: 9h às 18h<br>Sábado: 9h às 14h</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact__form">
+                        <form id="contact-form">
+                            <div class="form__group">
+                                <input type="text" id="contact-name" name="name" placeholder="Seu nome" required>
+                            </div>
+                            <div class="form__group">
+                                <input type="email" id="contact-email" name="email" placeholder="Seu email" required>
+                            </div>
+                            <div class="form__group">
+                                <input type="tel" id="contact-phone" name="phone" placeholder="Seu telefone (opcional)">
+                            </div>
+                            <div class="form__group">
+                                <input type="text" id="contact-subject" name="subject" placeholder="Assunto" required>
+                            </div>
+                            <div class="form__group">
+                                <textarea id="contact-message" name="message" placeholder="Sua mensagem" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary btn--full">
+                                <i class="fas fa-paper-plane"></i>
+                                Enviar Mensagem
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <div class="footer__brand">
+                        <a href="/" class="footer__logo">
+                            <i class="fas fa-rocket"></i>
+                            <span>Otimização</span>
+                        </a>
+                        <p class="footer__description">
+                            Soluções profissionais de otimização para Windows. 
+                            Maximize a performance do seu sistema.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="footer__section">
+                    <h4 class="footer__title">Produtos</h4>
+                    <ul class="footer__links">
+                        <li><a href="catalog.html">Catálogo</a></li>
+                        <li><a href="#products">Softwares</a></li>
+                        <li><a href="#features">Recursos</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h4 class="footer__title">Suporte</h4>
+                    <ul class="footer__links">
+                        <li><a href="contact.html">Contato</a></li>
+                        <li><a href="my-tickets.html" id="support-tickets">Tickets</a></li>
+                        <li><a href="#" id="help-center">Central de Ajuda</a></li>
+                        <li><a href="#" id="faq">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h4 class="footer__title">Redes Sociais</h4>
+                    <div class="footer__social">
+                        <a href="#" class="social__link">
+                            <i class="fab fa-discord"></i>
+                        </a>
+                        <a href="#" class="social__link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social__link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <div class="footer__copyright">
+                    <p>&copy; 2024 Otimização Softwares. Todos os direitos reservados.</p>
+                </div>
+                <div class="footer__credit">
+                    <p>Desenvolvido por <a href="https://discord.gg/akemi" target="_blank">(Discord) akemi.gg</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <!-- Login Modal -->
+    <div class="modal" id="login-modal">
+        <div class="modal__content">
+            <div class="modal__header">
+                <h3 class="modal__title">Entrar</h3>
+                <button class="modal__close" id="login-modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal__body">
+                <form id="login-form">
+                    <div class="form__group">
+                        <label for="login-email">Email</label>
+                        <input type="email" id="login-email" name="email" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="login-password">Senha</label>
+                        <input type="password" id="login-password" name="password" required>
+                    </div>
+                    <div class="form__group form__group--checkbox">
+                        <input type="checkbox" id="remember-me" name="remember">
+                        <label for="remember-me">Lembrar de mim</label>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full">
+                        <i class="fas fa-sign-in-alt"></i>
+                        Entrar
+                    </button>
+                </form>
+                <div class="modal__footer">
+                    <p>Não tem uma conta? <a href="#" id="show-register">Cadastre-se</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal" id="register-modal">
+        <div class="modal__content">
+            <div class="modal__header">
+                <h3 class="modal__title">Cadastrar</h3>
+                <button class="modal__close" id="register-modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal__body">
+                <form id="register-form">
+                    <div class="form__group">
+                        <label for="register-username">Nome de usuário</label>
+                        <input type="text" id="register-username" name="username" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="register-email">Email</label>
+                        <input type="email" id="register-email" name="email" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="register-password">Senha</label>
+                        <input type="password" id="register-password" name="password" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="register-confirm-password">Confirmar senha</label>
+                        <input type="password" id="register-confirm-password" name="confirmPassword" required>
+                    </div>
+                    <div class="form__group form__group--checkbox">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">Aceito os <a href="#" target="_blank">termos de uso</a></label>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full">
+                        <i class="fas fa-user-plus"></i>
+                        Cadastrar
+                    </button>
+                </form>
+                <div class="modal__footer">
+                    <p>Já tem uma conta? <a href="#" id="show-login">Entre aqui</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loading-overlay">
+        <div class="loading__spinner">
+            <i class="fas fa-spinner fa-spin"></i>
+            <p>Carregando...</p>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast" id="toast">
+        <div class="toast__content">
+            <i class="toast__icon"></i>
+            <span class="toast__message"></span>
+        </div>
+        <button class="toast__close">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="/js/auth.js"></script>
+    <script src="/js/api.js"></script>
+    <script src="/js/components.js"></script>
+    <script src="/js/main.js"></script>
+</body>
+</html>

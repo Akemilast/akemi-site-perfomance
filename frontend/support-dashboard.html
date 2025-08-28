@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de Suporte - Otimização Softwares</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/support-dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <div class="header__brand">
+                    <a href="/" class="header__logo">
+                        <i class="fas fa-rocket"></i>
+                        <span>Otimização</span>
+                    </a>
+                </div>
+                
+                <nav class="header__nav">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <a href="/" class="nav__link">
+                                <i class="fas fa-home"></i>
+                                Início
+                            </a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="/catalog.html" class="nav__link">
+                                <i class="fas fa-th-large"></i>
+                                Catálogo
+                            </a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="/contact.html" class="nav__link">
+                                <i class="fas fa-envelope"></i>
+                                Contato
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                
+                <div class="header__actions">
+                    <div class="user-info" id="user-info" style="display: none;">
+                        <span class="user-name" id="user-name"></span>
+                        <button class="btn btn--secondary btn--sm" id="logout-btn">
+                            <i class="fas fa-sign-out-alt"></i>
+                            Sair
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Dashboard Header -->
+        <section class="dashboard-header">
+            <div class="container">
+                <div class="dashboard-header__content">
+                    <div class="dashboard-header__title">
+                        <h1>
+                            <i class="fas fa-headset"></i>
+                            Dashboard de Suporte
+                        </h1>
+                        <p>Gerencie tickets e forneça suporte aos clientes</p>
+                    </div>
+                    
+                    <div class="dashboard-header__actions">
+                        <button class="btn btn--primary" id="refresh-btn">
+                            <i class="fas fa-sync-alt"></i>
+                            Atualizar
+                        </button>
+                        <button class="btn btn--secondary" id="new-ticket-btn">
+                            <i class="fas fa-plus"></i>
+                            Novo Ticket
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics Cards -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid" id="stats-grid">
+                    <!-- Stats serão carregadas dinamicamente -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Filters and Search -->
+        <section class="filters-section">
+            <div class="container">
+                <div class="filters">
+                    <div class="filters__search">
+                        <div class="search-box">
+                            <i class="fas fa-search"></i>
+                            <input type="text" id="search-input" placeholder="Buscar tickets...">
+                        </div>
+                    </div>
+                    
+                    <div class="filters__controls">
+                        <select id="status-filter" class="filter-select">
+                            <option value="">Todos os Status</option>
+                            <option value="aberto">Aberto</option>
+                            <option value="em_andamento">Em Andamento</option>
+                            <option value="aguardando_cliente">Aguardando Cliente</option>
+                            <option value="fechado">Fechado</option>
+                        </select>
+                        
+                        <select id="priority-filter" class="filter-select">
+                            <option value="">Todas as Prioridades</option>
+                            <option value="baixa">Baixa</option>
+                            <option value="media">Média</option>
+                            <option value="alta">Alta</option>
+                            <option value="urgente">Urgente</option>
+                        </select>
+                        
+                        <select id="category-filter" class="filter-select">
+                            <option value="">Todas as Categorias</option>
+                            <option value="geral">Geral</option>
+                            <option value="tecnico">Suporte Técnico</option>
+                            <option value="vendas">Vendas</option>
+                            <option value="financeiro">Financeiro</option>
+                            <option value="reclamacao">Reclamação</option>
+                            <option value="sugestao">Sugestão</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tickets List -->
+        <section class="tickets-section">
+            <div class="container">
+                <div class="tickets-container">
+                    <div class="tickets-list" id="tickets-list">
+                        <!-- Tickets serão carregados dinamicamente -->
+                    </div>
+                    
+                    <div class="tickets-pagination" id="tickets-pagination">
+                        <!-- Paginação será carregada dinamicamente -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Ticket Detail Modal -->
+    <div class="modal" id="ticket-modal">
+        <div class="modal__content modal__content--large">
+            <div class="modal__header">
+                <h3 class="modal__title" id="ticket-modal-title">Detalhes do Ticket</h3>
+                <button class="modal__close" id="ticket-modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal__body">
+                <div class="ticket-detail" id="ticket-detail">
+                    <!-- Conteúdo será carregado dinamicamente -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- New Ticket Modal -->
+    <div class="modal" id="new-ticket-modal">
+        <div class="modal__content">
+            <div class="modal__header">
+                <h3 class="modal__title">Criar Novo Ticket</h3>
+                <button class="modal__close" id="new-ticket-modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal__body">
+                <form id="new-ticket-form">
+                    <div class="form__group">
+                        <label for="ticket-title">Título</label>
+                        <input type="text" id="ticket-title" name="title" required>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="ticket-category">Categoria</label>
+                        <select id="ticket-category" name="category" required>
+                            <option value="geral">Geral</option>
+                            <option value="tecnico">Suporte Técnico</option>
+                            <option value="vendas">Vendas</option>
+                            <option value="financeiro">Financeiro</option>
+                            <option value="reclamacao">Reclamação</option>
+                            <option value="sugestao">Sugestão</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="ticket-priority">Prioridade</label>
+                        <select id="ticket-priority" name="priority" required>
+                            <option value="baixa">Baixa</option>
+                            <option value="media" selected>Média</option>
+                            <option value="alta">Alta</option>
+                            <option value="urgente">Urgente</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="ticket-description">Descrição</label>
+                        <textarea id="ticket-description" name="description" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn--primary btn--full">
+                        <i class="fas fa-plus"></i>
+                        Criar Ticket
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loading-overlay">
+        <div class="loading__spinner">
+            <i class="fas fa-spinner fa-spin"></i>
+            <p>Carregando...</p>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast" id="toast">
+        <div class="toast__content">
+            <i class="toast__icon"></i>
+            <span class="toast__message"></span>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/api.js"></script>
+    <script src="/js/components.js"></script>
+    <script src="/js/support-dashboard.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato e Suporte - Otimização Softwares</title>
+    <meta name="description" content="Entre em contato conosco para suporte técnico, dúvidas ou sugestões sobre nossos softwares de otimização.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/components.css">
+    <link rel="stylesheet" href="/css/contact.css">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__brand">
+                <a href="/" class="nav__logo">
+                    <i class="fas fa-rocket"></i>
+                    <span>Otimização</span>
+                </a>
+            </div>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="/" class="nav__link">Início</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="/catalog.html" class="nav__link">Catálogo</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="/#about" class="nav__link">Sobre</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="/contact.html" class="nav__link active">Contato</a>
+                    </li>
+                </ul>
+                
+                <div class="nav__actions">
+                    <button class="btn btn--ghost" id="login-btn">
+                        <i class="fas fa-sign-in-alt"></i>
+                        Entrar
+                    </button>
+                    <button class="btn btn--primary" id="register-btn">
+                        <i class="fas fa-user-plus"></i>
+                        Cadastrar
+                    </button>
+                    <div class="user-menu" id="user-menu" style="display: none;">
+                        <button class="user-menu__toggle" id="user-menu-toggle">
+                            <i class="fas fa-user-circle"></i>
+                            <span id="user-name">Usuário</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="user-menu__dropdown" id="user-dropdown">
+                            <a href="#" class="user-menu__item" id="profile-link">
+                                <i class="fas fa-user"></i>
+                                Perfil
+                            </a>
+                            <a href="#" class="user-menu__item" id="support-link">
+                                <i class="fas fa-headset"></i>
+                                Suporte
+                            </a>
+                            <hr class="user-menu__divider">
+                            <a href="#" class="user-menu__item" id="logout-link">
+                                <i class="fas fa-sign-out-alt"></i>
+                                Sair
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="nav__toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <div class="page-header__content">
+                    <h1 class="page-header__title">Contato e Suporte</h1>
+                    <p class="page-header__description">
+                        Estamos aqui para ajudar! Entre em contato conosco para suporte técnico, dúvidas ou sugestões.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Methods -->
+        <section class="contact-methods">
+            <div class="container">
+                <div class="contact-methods__grid">
+                    <div class="contact-method">
+                        <div class="contact-method__icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3 class="contact-method__title">Email</h3>
+                        <p class="contact-method__description">
+                            Envie-nos um email e responderemos em até 24 horas
+                        </p>
+                        <a href="mailto:contato@otimizacao.com" class="contact-method__link">
+                            contato@otimizacao.com
+                        </a>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <div class="contact-method__icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3 class="contact-method__title">Telefone</h3>
+                        <p class="contact-method__description">
+                            Ligue para nosso suporte durante o horário comercial
+                        </p>
+                        <a href="tel:+5511999999999" class="contact-method__link">
+                            +55 (11) 99999-9999
+                        </a>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <div class="contact-method__icon">
+                            <i class="fab fa-discord"></i>
+                        </div>
+                        <h3 class="contact-method__title">Discord</h3>
+                        <p class="contact-method__description">
+                            Junte-se à nossa comunidade no Discord
+                        </p>
+                        <a href="https://discord.gg/akemi" target="_blank" class="contact-method__link">
+                            akemi.gg
+                        </a>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <div class="contact-method__icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3 class="contact-method__title">Suporte 24/7</h3>
+                        <p class="contact-method__description">
+                            Sistema de tickets para suporte prioritário
+                        </p>
+                        <button class="btn btn--primary" onclick="showSupportTickets()">
+                            <i class="fas fa-ticket-alt"></i>
+                            Abrir Ticket
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact-form-section">
+            <div class="container">
+                <div class="contact-form__content">
+                    <div class="contact-form__info">
+                        <h2 class="section__title">Envie-nos uma Mensagem</h2>
+                        <p class="section__description">
+                            Preencha o formulário abaixo e entraremos em contato o mais rápido possível.
+                        </p>
+                        
+                        <div class="contact-info">
+                            <div class="contact-info__item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h4>Endereço</h4>
+                                    <p>São Paulo, SP - Brasil</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-info__item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <h4>Horário de Atendimento</h4>
+                                    <p>Segunda a Sexta: 9h às 18h<br>Sábado: 9h às 14h</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-info__item">
+                                <i class="fas fa-reply"></i>
+                                <div>
+                                    <h4>Tempo de Resposta</h4>
+                                    <p>Email: até 24 horas<br>Telefone: imediato</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form__form">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form__row">
+                                <div class="form__group">
+                                    <label for="contact-name">Nome *</label>
+                                    <input type="text" id="contact-name" name="name" required>
+                                </div>
+                                <div class="form__group">
+                                    <label for="contact-email">Email *</label>
+                                    <input type="email" id="contact-email" name="email" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form__row">
+                                <div class="form__group">
+                                    <label for="contact-phone">Telefone</label>
+                                    <input type="tel" id="contact-phone" name="phone">
+                                </div>
+                                <div class="form__group">
+                                    <label for="contact-subject">Assunto *</label>
+                                    <select id="contact-subject" name="subject" required>
+                                        <option value="">Selecione um assunto</option>
+                                        <option value="suporte">Suporte Técnico</option>
+                                        <option value="vendas">Informações de Venda</option>
+                                        <option value="sugestao">Sugestão</option>
+                                        <option value="reclamacao">Reclamação</option>
+                                        <option value="parceria">Parceria</option>
+                                        <option value="outro">Outro</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="form__group">
+                                <label for="contact-message">Mensagem *</label>
+                                <textarea id="contact-message" name="message" rows="6" required placeholder="Descreva sua dúvida, sugestão ou problema..."></textarea>
+                            </div>
+                            
+                            <div class="form__group form__group--checkbox">
+                                <input type="checkbox" id="contact-privacy" name="privacy" required>
+                                <label for="contact-privacy">
+                                    Concordo com a <a href="#" target="_blank">política de privacidade</a> e autorizo o uso dos meus dados para contato.
+                                </label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn--primary btn--large btn--full">
+                                <i class="fas fa-paper-plane"></i>
+                                Enviar Mensagem
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Support Tickets Section -->
+        <section class="support-tickets" id="support-tickets-section" style="display: none;">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Meus Tickets de Suporte</h2>
+                    <p class="section__description">
+                        Gerencie seus tickets de suporte e acompanhe o status
+                    </p>
+                </div>
+                
+                <div class="tickets__actions">
+                    <button class="btn btn--primary" onclick="showCreateTicketModal()">
+                        <i class="fas fa-plus"></i>
+                        Novo Ticket
+                    </button>
+                </div>
+                
+                <div class="tickets__list" id="tickets-list">
+                    <!-- Tickets serão carregados dinamicamente -->
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="container">
+                <div class="section__header">
+                    <h2 class="section__title">Perguntas Frequentes</h2>
+                    <p class="section__description">
+                        Encontre respostas para as dúvidas mais comuns
+                    </p>
+                </div>
+                
+                <div class="faq__list">
+                    <div class="faq__item">
+                        <div class="faq__question">
+                            <h3>Como instalar os softwares?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq__answer">
+                            <p>Após a compra, você receberá um link de download por email. Execute o instalador como administrador e siga as instruções na tela. O processo é simples e guiado.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq__item">
+                        <div class="faq__question">
+                            <h3>Os softwares são seguros?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq__answer">
+                            <p>Sim, todos os nossos softwares são desenvolvidos com foco na segurança. Eles não contêm malware, vírus ou qualquer código malicioso. São testados extensivamente antes do lançamento.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq__item">
+                        <div class="faq__question">
+                            <h3>Posso usar em múltiplos computadores?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq__answer">
+                            <p>Depende da licença adquirida. Licenças individuais permitem uso em um computador. Licenças familiares ou empresariais permitem uso em múltiplos dispositivos. Consulte os detalhes da licença.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq__item">
+                        <div class="faq__question">
+                            <h3>Oferecem suporte técnico?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq__answer">
+                            <p>Sim, oferecemos suporte técnico completo por email, telefone e sistema de tickets. Nossa equipe está disponível para ajudar com qualquer dúvida ou problema técnico.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq__item">
+                        <div class="faq__question">
+                            <h3>Há garantia de devolução?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq__answer">
+                            <p>Oferecemos garantia de 30 dias para devolução do dinheiro se você não ficar satisfeito com o produto. Entre em contato conosco para processar a devolução.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <div class="footer__brand">
+                        <a href="/" class="footer__logo">
+                            <i class="fas fa-rocket"></i>
+                            <span>Otimização</span>
+                        </a>
+                        <p class="footer__description">
+                            Soluções profissionais de otimização para Windows. 
+                            Maximize a performance do seu sistema.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="footer__section">
+                    <h4 class="footer__title">Produtos</h4>
+                    <ul class="footer__links">
+                        <li><a href="/catalog.html">Catálogo</a></li>
+                        <li><a href="/#products">Softwares</a></li>
+                        <li><a href="/#features">Recursos</a></li>
+                        <li><a href="/#about">Sobre</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h4 class="footer__title">Suporte</h4>
+                    <ul class="footer__links">
+                        <li><a href="/contact.html">Contato</a></li>
+                        <li><a href="#" id="support-tickets">Tickets</a></li>
+                        <li><a href="#" id="help-center">Central de Ajuda</a></li>
+                        <li><a href="#" id="faq">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h4 class="footer__title">Redes Sociais</h4>
+                    <div class="footer__social">
+                        <a href="#" class="social__link">
+                            <i class="fab fa-discord"></i>
+                        </a>
+                        <a href="#" class="social__link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social__link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <div class="footer__copyright">
+                    <p>&copy; 2024 Otimização Softwares. Todos os direitos reservados.</p>
+                </div>
+                <div class="footer__credit">
+                    <p>Desenvolvido por <a href="https://discord.gg/akemi" target="_blank">(Discord) akemi.gg</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Create Ticket Modal -->
+    <div class="modal" id="create-ticket-modal">
+        <div class="modal__content">
+            <div class="modal__header">
+                <h3 class="modal__title">Criar Ticket de Suporte</h3>
+                <button class="modal__close" id="create-ticket-modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal__body">
+                <form id="create-ticket-form">
+                    <div class="form__group">
+                        <label for="ticket-title">Título *</label>
+                        <input type="text" id="ticket-title" name="title" required placeholder="Resumo do problema">
+                    </div>
+                    
+                    <div class="form__row">
+                        <div class="form__group">
+                            <label for="ticket-category">Categoria *</label>
+                            <select id="ticket-category" name="category" required>
+                                <option value="">Selecione uma categoria</option>
+                                <option value="technical">Técnico</option>
+                                <option value="billing">Faturamento</option>
+                                <option value="feature">Sugestão de Recurso</option>
+                                <option value="general">Geral</option>
+                            </select>
+                        </div>
+                        <div class="form__group">
+                            <label for="ticket-priority">Prioridade</label>
+                            <select id="ticket-priority" name="priority">
+                                <option value="low">Baixa</option>
+                                <option value="medium" selected>Média</option>
+                                <option value="high">Alta</option>
+                                <option value="urgent">Urgente</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="ticket-description">Descrição *</label>
+                        <textarea id="ticket-description" name="description" rows="5" required placeholder="Descreva detalhadamente o problema ou solicitação..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn--primary btn--full">
+                        <i class="fas fa-ticket-alt"></i>
+                        Criar Ticket
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ticket Detail Modal -->
+    <div class="modal" id="ticket-detail-modal">
+        <div class="modal__content modal__content--large">
+            <div class="modal__header">
+                <h3 class="modal__title" id="ticket-detail-title">Detalhes do Ticket</h3>
+                <button class="modal__close" id="ticket-detail-modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal__body" id="ticket-detail-body">
+                <!-- Conteúdo será carregado dinamicamente -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modals de Autenticação -->
+    <div class="modal" id="login-modal">
+        <div class="modal__content">
+            <div class="modal__header">
+                <h3 class="modal__title">Entrar</h3>
+                <button class="modal__close" id="login-modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal__body">
+                <form id="login-form">
+                    <div class="form__group">
+                        <label for="login-email">Email</label>
+                        <input type="email" id="login-email" name="email" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="login-password">Senha</label>
+                        <input type="password" id="login-password" name="password" required>
+                    </div>
+                    <div class="form__group form__group--checkbox">
+                        <input type="checkbox" id="remember-me" name="remember">
+                        <label for="remember-me">Lembrar de mim</label>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full">
+                        <i class="fas fa-sign-in-alt"></i>
+                        Entrar
+                    </button>
+                </form>
+                <div class="modal__footer">
+                    <p>Não tem uma conta? <a href="#" id="show-register">Cadastre-se</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="register-modal">
+        <div class="modal__content">
+            <div class="modal__header">
+                <h3 class="modal__title">Cadastrar</h3>
+                <button class="modal__close" id="register-modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal__body">
+                <form id="register-form">
+                    <div class="form__group">
+                        <label for="register-username">Nome de usuário</label>
+                        <input type="text" id="register-username" name="username" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="register-email">Email</label>
+                        <input type="email" id="register-email" name="email" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="register-password">Senha</label>
+                        <input type="password" id="register-password" name="password" required>
+                    </div>
+                    <div class="form__group">
+                        <label for="register-confirm-password">Confirmar senha</label>
+                        <input type="password" id="register-confirm-password" name="confirmPassword" required>
+                    </div>
+                    <div class="form__group form__group--checkbox">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">Aceito os <a href="#" target="_blank">termos de uso</a></label>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--full">
+                        <i class="fas fa-user-plus"></i>
+                        Cadastrar
+                    </button>
+                </form>
+                <div class="modal__footer">
+                    <p>Já tem uma conta? <a href="#" id="show-login">Entre aqui</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loading-overlay">
+        <div class="loading__spinner">
+            <i class="fas fa-spinner fa-spin"></i>
+            <p>Carregando...</p>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast" id="toast">
+        <div class="toast__content">
+            <i class="toast__icon"></i>
+            <span class="toast__message"></span>
+        </div>
+        <button class="toast__close">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="/js/auth.js"></script>
+    <script src="/js/api.js"></script>
+    <script src="/js/components.js"></script>
+    <script src="/js/contact.js"></script>
+</body>
+</html>
+

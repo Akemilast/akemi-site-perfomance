@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Tickets - Otimização Softwares</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/my-tickets.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <div class="header__brand">
+                    <a href="index.html" class="header__logo">
+                        <i class="fas fa-rocket"></i>
+                        <span>Otimização</span>
+                    </a>
+                </div>
+                
+                <nav class="header__nav">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <a href="index.html" class="nav__link">
+                                <i class="fas fa-home"></i>
+                                Início
+                            </a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="catalog.html" class="nav__link">
+                                <i class="fas fa-th-large"></i>
+                                Catálogo
+                            </a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="contact.html" class="nav__link">
+                                <i class="fas fa-envelope"></i>
+                                Contato
+                            </a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="my-tickets.html" class="nav__link nav__link--active">
+                                <i class="fas fa-ticket-alt"></i>
+                                Meus Tickets
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                
+                <div class="header__actions">
+                    <div class="user-info" id="user-info" style="display: none;">
+                        <span class="user-name" id="user-name"></span>
+                        <button class="btn btn--secondary btn--sm" id="logout-btn">
+                            <i class="fas fa-sign-out-alt"></i>
+                            Sair
+                        </button>
+                    </div>
+                    <div class="header__auth" id="header-auth">
+                        <button class="btn btn--secondary" id="login-btn">
+                            <i class="fas fa-sign-in-alt"></i>
+                            Entrar
+                        </button>
+                        <button class="btn btn--primary" id="register-btn">
+                            <i class="fas fa-user-plus"></i>
+                            Cadastrar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <div class="page-header__content">
+                    <div class="page-header__title">
+                        <h1>
+                            <i class="fas fa-ticket-alt"></i>
+                            Meus Tickets de Suporte
+                        </h1>
+                        <p>Acompanhe seus tickets e converse com nossa equipe de suporte</p>
+                    </div>
+                    
+                    <div class="page-header__actions">
+                        <button class="btn btn--primary" id="new-ticket-btn">
+                            <i class="fas fa-plus"></i>
+                            Novo Ticket
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tickets List -->
+        <section class="tickets-section">
+            <div class="container">
+                <div class="tickets-container">
+                    <div class="tickets-filters">
+                        <div class="filters__search">
+                            <div class="search-box">
+                                <i class="fas fa-search"></i>
+                                <input type="text" id="search-input" placeholder="Buscar tickets...">
+                            </div>
+                        </div>
+                        
+                        <div class="filters__controls">
+                            <select id="status-filter" class="filter-select">
+                                <option value="">Todos os Status</option>
+                                <option value="aberto">Aberto</option>
+                                <option value="em_andamento">Em Andamento</option>
+                                <option value="aguardando_cliente">Aguardando Cliente</option>
+                                <option value="fechado">Fechado</option>
+                            </select>
+                            
+                            <select id="category-filter" class="filter-select">
+                                <option value="">Todas as Categorias</option>
+                                <option value="geral">Geral</option>
+                                <option value="tecnico">Suporte Técnico</option>
+                                <option value="vendas">Vendas</option>
+                                <option value="financeiro">Financeiro</option>
+                                <option value="reclamacao">Reclamação</option>
+                                <option value="sugestao">Sugestão</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="tickets-list" id="tickets-list">
+                        <!-- Tickets serão carregados dinamicamente -->
+                    </div>
+                    
+                    <div class="tickets-pagination" id="tickets-pagination">
+                        <!-- Paginação será carregada dinamicamente -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__section">
+                    <div class="footer__brand">
+                        <a href="index.html" class="footer__logo">
+                            <i class="fas fa-rocket"></i>
+                            <span>Otimização</span>
+                        </a>
+                        <p class="footer__description">
+                            Soluções profissionais de otimização para Windows. 
+                            Maximize a performance do seu sistema.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="footer__section">
+                    <h4 class="footer__title">Produtos</h4>
+                    <ul class="footer__links">
+                        <li><a href="catalog.html">Catálogo</a></li>
+                        <li><a href="index.html#products">Softwares</a></li>
+                        <li><a href="index.html#features">Recursos</a></li>
+                        <li><a href="index.html#about">Sobre</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h4 class="footer__title">Suporte</h4>
+                    <ul class="footer__links">
+                        <li><a href="contact.html">Contato</a></li>
+                        <li><a href="my-tickets.html">Tickets</a></li>
+                        <li><a href="#">Central de Ajuda</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__section">
+                    <h4 class="footer__title">Redes Sociais</h4>
+                    <div class="footer__social">
+                        <a href="#" class="social__link">
+                            <i class="fab fa-discord"></i>
+                        </a>
+                        <a href="#" class="social__link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social__link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <div class="footer__copyright">
+                    <p>&copy; 2024 Otimização Softwares. Todos os direitos reservados.</p>
+                </div>
+                <div class="footer__credit">
+                    <p>Desenvolvido por <a href="https://discord.gg/akemi" target="_blank">(Discord) akemi.gg</a></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- New Ticket Modal -->
+    <div class="modal" id="new-ticket-modal">
+        <div class="modal__content">
+            <div class="modal__header">
+                <h3 class="modal__title">Criar Novo Ticket</h3>
+                <button class="modal__close" id="new-ticket-modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal__body">
+                <form id="new-ticket-form">
+                    <div class="form__group">
+                        <label for="ticket-title">Título</label>
+                        <input type="text" id="ticket-title" name="title" placeholder="Descreva brevemente o problema" required>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="ticket-category">Categoria</label>
+                        <select id="ticket-category" name="category" required>
+                            <option value="">Selecione uma categoria</option>
+                            <option value="geral">Geral</option>
+                            <option value="tecnico">Suporte Técnico</option>
+                            <option value="vendas">Vendas</option>
+                            <option value="financeiro">Financeiro</option>
+                            <option value="reclamacao">Reclamação</option>
+                            <option value="sugestao">Sugestão</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="ticket-priority">Prioridade</label>
+                        <select id="ticket-priority" name="priority" required>
+                            <option value="baixa">Baixa</option>
+                            <option value="media" selected>Média</option>
+                            <option value="alta">Alta</option>
+                            <option value="urgente">Urgente</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="ticket-description">Descrição</label>
+                        <textarea id="ticket-description" name="description" rows="5" 
+                                  placeholder="Descreva detalhadamente o problema ou solicitação..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn--primary btn--full">
+                        <i class="fas fa-plus"></i>
+                        Criar Ticket
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ticket Detail Modal -->
+    <div class="modal" id="ticket-modal">
+        <div class="modal__content modal__content--large">
+            <div class="modal__header">
+                <h3 class="modal__title" id="ticket-modal-title">Detalhes do Ticket</h3>
+                <button class="modal__close" id="ticket-modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal__body">
+                <div class="ticket-detail" id="ticket-detail">
+                    <!-- Conteúdo será carregado dinamicamente -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loading-overlay">
+        <div class="loading__spinner">
+            <i class="fas fa-spinner fa-spin"></i>
+            <p>Carregando...</p>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast" id="toast">
+        <div class="toast__content">
+            <i class="toast__icon"></i>
+            <span class="toast__message"></span>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/js/api.js"></script>
+    <script src="/js/components.js"></script>
+    <script src="/js/auth.js"></script>
+    <script src="/js/my-tickets.js"></script>
+</body>
+</html>
+
